@@ -1,0 +1,65 @@
+# Dependency directories
+node_modules/
+/node_modules
+/apps/*/node_modules
+/packages/*/node_modules
+
+# Next.js build and cache
+.next/
+/apps/frontend/.next/
+out/
+build/
+dist/
+next-env.d.ts
+
+# Turbo repo
+.turbo/
+.turbo
+
+# Local environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# Testing / Playwright / Cypress / Coverage
+/cypress/screenshots/
+/cypress/videos/
+/playwright-report/
+/test-results/
+coverage/
+.nyc_output/
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# System Files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# App-specific runtime/compiled assets
+/apps/backend/uploads/
+/apps/backend/dist/
+/apps/backend/build/
+/uploads/
+*.pdf
+.vercel
+
