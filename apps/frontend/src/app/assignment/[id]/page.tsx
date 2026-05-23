@@ -187,7 +187,7 @@ export default function AssignmentOutputPage() {
         <div className="flex flex-wrap items-center gap-3 pt-2">
           <button
             onClick={handleDownloadPdf}
-            className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-zinc-100 hover:bg-white text-black text-xs font-bold transition-all shadow-md active:scale-97 select-none"
+            className="flex items-center gap-2 px-5 py-2.5 rounded-full border border-zinc-300 bg-white hover:bg-zinc-50 text-zinc-800 text-xs font-bold transition-all active:scale-[0.98] select-none"
           >
             <Download className="w-4 h-4" />
             <span>Download as PDF</span>
@@ -195,7 +195,7 @@ export default function AssignmentOutputPage() {
 
           <button
             onClick={handleRegenerate}
-            className="flex items-center gap-2 px-5 py-2.5 rounded-xl border border-zinc-800 bg-zinc-950/60 hover:bg-zinc-800 text-zinc-300 hover:text-white text-xs font-bold transition-all active:scale-97 select-none"
+            className="flex items-center gap-2 px-5 py-2.5 rounded-full border border-zinc-300 bg-white hover:bg-zinc-50 text-zinc-800 text-xs font-bold transition-all active:scale-[0.98] select-none"
           >
             <RefreshCw className="w-4 h-4" />
             <span>Regenerate Assignment</span>

@@ -84,7 +84,7 @@ export default function ExamPaper({ paper, subject, classNameLabel }: ExamPaperP
               <div key={section.title} className="space-y-4">
                 
                 {/* Section Header Box */}
-                <div className="p-2 bg-zinc-100 border-l-4 border-zinc-900 flex items-center justify-between select-none">
+                <div className="px-4 py-2.5 bg-zinc-100/90 border border-zinc-200/70 rounded-lg flex items-center justify-between select-none">
                   <h3 className="text-base font-extrabold text-black font-serif">
                     Section {char} — {section.title}
                   </h3>
